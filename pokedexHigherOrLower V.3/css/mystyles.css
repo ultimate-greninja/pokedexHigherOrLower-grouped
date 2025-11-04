@@ -1,0 +1,112 @@
+body{
+    background-color: white;
+}
+#title{
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom: 90;
+    border: 10px double black;
+    text-align: center;
+    font-size: 50px;
+    background-color: red;
+}
+#ButtonH{
+    position: absolute;
+    text-align: center;
+    font-size: 50px;
+    left:0;
+    right:0;
+    bottom:50%;
+    top:0%;
+    background-color: red;
+    transition: ease-in .25s;
+}
+#ButtonL{
+    position: absolute;
+    text-align: center;
+    font-size: 50px;
+    left:0;
+    right:0;
+    bottom:0%;
+    top:50%;
+    background-color: white;   
+    transition: ease-in .25s;
+}
+#ButtonH:hover{
+    background-color: rgb(200, 0, 0);
+    transition: ease-in .25s;
+}
+#ButtonL:hover{
+    background-color: rgb(230,230,230);
+    transition: ease-in .25s;
+}
+#box{
+    position: absolute;
+    bottom:0%;
+    top:55%;
+    left:0;
+    right:0;
+    padding:40px;
+
+}
+#next_css{
+    position: absolute;
+    bottom:45%;
+    top:50%;
+    left:40%;
+    right:40%;
+    background-color: black;
+    color: white;
+    transition: ease-in .25s;
+}
+#next:hover{
+    background-color: rgb(50,50,50);
+    transition: ease-in .25s;
+}
+#pokemon_current{
+    position: absolute;
+    text-align: center;
+    top:25%;
+    bottom:55%;
+    left:15%;
+    right:70%;
+    font-size: 20px
+}
+#pokemon_opponent{
+    position: absolute;
+    text-align: center;
+    top:25%;
+    bottom:55%;
+    right:20%;
+    left:80%;
+    font-size: 20px
+}
+#vs{
+    position: absolute;
+    top:25%;
+    left:45%;
+    right:50%;
+}
+#score{
+    position: absolute;
+    top:5px;
+    right:20px;
+}
+#lose{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    bottom: 0%;
+    right: 0%;
+    background-image: linear-gradient(red, white);
+    font-size: 90px;
+}
+#lose_message{
+    position: absolute;
+    top:30%;
+    text-align: center;
+    left:0%;
+    right:0%;
+}
